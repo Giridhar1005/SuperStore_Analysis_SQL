@@ -1,39 +1,27 @@
 # SQL Sales Analysis Capstone Project
 
-A complete SQL-based data analysis project performed on the **Sample Superstore Dataset** using **PostgreSQL**. The objective of this project is to demonstrate SQL skills ranging from database setup and exploratory analysis to advanced business insights using window functions and analytical queries.
+A comprehensive SQL-based data analysis project using **PostgreSQL** and the **Sample Superstore Dataset**. This project demonstrates SQL skills ranging from database setup and data exploration to advanced business analytics using aggregate functions and window functions.
 
 ---
 
-# Project Overview
+## Project Overview
 
-This project simulates the work of a Data Analyst who receives raw sales data and extracts meaningful business insights using SQL.
+The objective of this project is to analyze retail sales data and generate meaningful business insights using SQL.
 
-The project includes:
+The project covers:
 
-- Database creation
-- Data import
-- Data exploration
-- Basic business analysis
-- Intermediate SQL analysis
-- Advanced analytical SQL queries
-- Result screenshots
-- Organized SQL scripts
-
----
-
-# Objectives
-
-- Build a PostgreSQL database
-- Import real business sales data
-- Explore the dataset
-- Perform sales and profit analysis
-- Identify business opportunities
-- Practice SQL analytical functions
-- Create a portfolio-ready SQL project
+- Database Creation
+- Data Exploration
+- Business Analysis
+- Intermediate SQL Queries
+- Advanced SQL Queries
+- Window Functions
+- Business Insights
+- Query Outputs
 
 ---
 
-# Tech Stack
+## Tech Stack
 
 - PostgreSQL
 - SQL
@@ -44,30 +32,56 @@ The project includes:
 
 # Dataset
 
-**Dataset Used**
+**Dataset Used:** Sample Superstore Dataset
 
-Sample Superstore Dataset
-
-The dataset contains retail sales transactions including:
+The dataset contains retail sales information including:
 
 - Orders
 - Customers
 - Products
 - Categories
 - Regions
-- States
-- Cities
 - Sales
 - Profit
-- Discount
 - Quantity
-- Shipping Information
-
-The dataset represents several years of sales records of a retail business.
+- Discount
+- Shipping Details
 
 ---
 
-# Database Structure
+# Project Structure
+
+```
+SQL_CAPSTONE_PROJECT
+│
+├── dataset
+│   └── Sample-Superstore.csv
+│
+├── outputs
+│   └── Query Outputs
+│
+├── screenshots
+│   ├── Architecture.png
+│   ├── Sales_by_category.png
+│   ├── Bottom_10_loss_products.png
+│   ├── Top_5_products_in_every_category.png
+│   ├── Monthly_Growth.png
+│   ├── Monthly_Running_revenue.png
+│   └── Top_customer_in_every_region.png
+│
+├── sql
+│   ├── 01_database_setup.sql
+│   ├── 02_data_exploration.sql
+│   ├── 03_basic_analysis.sql
+│   ├── 04_intermediate_analysis.sql
+│   └── 05_advanced_analysis.sql
+│
+└── README.md
+```
+
+---
+
+# Database Architecture
 
 Database Name
 
@@ -87,251 +101,213 @@ Table
 orders
 ```
 
----
+### Database Connection
 
-# Project Structure
+![Database Connection](screenshots/Architecture.png)
 
-```
-SQL_CAPSTONE_PROJECT/
+### Database Structure
 
-│
-├── dataset/
-│     └── Sample Superstore.csv
-│
-├── outputs/
-│     └── Query Results
-│
-├── screenshots/
-│     └── Project Screenshots
-│
-├── sql/
-│     ├── 01_database_setup.sql
-│     ├── 02_data_exploration.sql
-│     ├── 03_basic_analysis.sql
-│     ├── 04_intermediate_analysis.sql
-│     └── 05_advanced_analysis.sql
-│
-└── README.md
-```
+![Database Structure](screenshots/Architecture(2).png)
 
 ---
 
-# Project Workflow
-
-```
-Dataset
-      │
-      ▼
-PostgreSQL Database
-      │
-      ▼
-Data Exploration
-      │
-      ▼
-Basic SQL Analysis
-      │
-      ▼
-Intermediate SQL Analysis
-      │
-      ▼
-Advanced Business Analysis
-      │
-      ▼
-Business Insights
-```
-
----
-
-# SQL Concepts Used
-
-This project covers:
+# 📖 SQL Concepts Used
 
 - SELECT
 - WHERE
-- ORDER BY
 - GROUP BY
 - HAVING
+- ORDER BY
 - DISTINCT
 - Aggregate Functions
-- Date Functions
 - Subqueries
-- Common Table Expressions (CTE)
 - Window Functions
 - ROW_NUMBER()
 - RANK()
 - LAG()
-- Running Totals
 - DATE_TRUNC()
 - ROUND()
+- SUM() OVER()
 
 ---
 
-# Analysis Performed
+# 🔍 Data Exploration
 
-## Data Exploration
+Performed exploratory analysis to understand the dataset before starting business analysis.
+
+### Analysis Performed
 
 - Total Records
 - Total Columns
-- Dataset Time Range
-- Product Categories
+- Date Range
+- Categories
 - Regions
-- Ship Modes
 - Customer Segments
+- Ship Modes
 - Total Customers
 - Total Products
 
----
+### SQL Query
 
-## Basic Analysis
+![Data Exploration Query](screenshots/Query(1).png)
 
-Examples include:
+### Output
 
-- Total Sales
-- Total Profit
-- Sales by Category
-- Sales by Region
-- Sales by Segment
-- Monthly Sales
-- Top Selling Products
-- Most Profitable Categories
+![Data Exploration Output](screenshots/Query(2).png)
 
 ---
 
-## Intermediate Analysis
+# Business Analysis
 
-Examples include:
+## 1.Sales by Category
 
-- Bottom Loss Making Products
-- Top Customers
-- Regional Sales Performance
-- Category-wise Profit
-- Customer Analysis
-- Product Performance
+### SQL Query
 
----
+![Sales Query](screenshots/Sales_by_category.png)
 
-## Advanced Analysis
+### Output
 
-Implemented advanced SQL analytical queries using Window Functions.
-
-Examples:
-
-### Sales by Category
-
-- Calculate total profit for each category.
+![Sales Output](outputs/sales_by_category.png)
 
 ---
 
-### Bottom 10 Loss Making Products
+## 2.Bottom 10 Loss Making Products
 
-Identify products generating the highest losses.
+### SQL Query
+
+![Bottom Loss Query](screenshots/Bottom_10_loss_products.png)
+
+### Output
+
+![Bottom Loss Output](outputs/Bottom_10_loss_products.png)
 
 ---
 
-### Top Products in Every Category
+## 3.Top Products in Every Category
 
-Used
+**SQL Concepts Used**
 
 - ROW_NUMBER()
 - PARTITION BY
+- ORDER BY
 
-to rank products within each category.
+### SQL Query
+
+![Top Products Query](screenshots/Top_5_products_in_every_category.png)
+
+### Output
+
+![Top Products Output](outputs/Top_5_productrs_in_every_category.png)
 
 ---
 
-### Monthly Growth Analysis
+## 4.Monthly Sales Growth Analysis
 
-Used
+**SQL Concepts Used**
 
 - DATE_TRUNC()
 - LAG()
 
-to calculate month-over-month growth percentage.
+### SQL Query
+
+![Monthly Growth Query](screenshots/Monthly_Growth.png)
+
+### Output
+
+![Monthly Growth Output](outputs/Monthly_Growth.png)
 
 ---
 
-### Running Revenue Analysis
+## 5. Monthly Running Revenue
 
-Calculated cumulative monthly revenue using
+**SQL Concepts Used**
 
-```
-SUM() OVER()
-```
+- SUM() OVER()
 
----
+### SQL Query
 
-### Top Customer in Every Region
+![Running Revenue Query](screenshots/Monthly_Running_revenue.png)
 
-Used
+### Output
 
-```
-RANK()
-OVER(PARTITION BY...)
-```
-
-to identify the highest revenue customer from every region.
+![Running Revenue Output](outputs/Monhtly_Running_revenue.png)
 
 ---
 
-# Sample Business Insights
+## 6.Top Customer in Every Region
 
-Some insights generated from the analysis include:
+**SQL Concepts Used**
 
-- Technology category generated the highest overall profit.
-- Furniture category contributed the lowest profit among all categories.
-- Several products consistently generated losses despite sales.
-- Monthly revenue showed seasonal fluctuations.
-- Certain customers contributed significantly more revenue than others.
-- Regional sales performance varied considerably across the dataset.
+- RANK()
+- PARTITION BY
+
+### SQL Query
+
+![Top Customer Query](screenshots/Top_customer_in_every_region.png)
+
+### Output
+
+![Top Customer Output](outputs/Top_cutomers_in_every_region.png)
 
 ---
 
-# Screenshots
+# Key Business Insights
 
-The repository includes screenshots of:
+- Technology generated the highest total profit.
+- Furniture generated the lowest profit among all categories.
+- Several products consistently generated losses despite recording sales.
+- Monthly sales fluctuated across different periods.
+- Running revenue analysis shows cumulative business growth over time.
+- Top customers contribute significantly to regional revenue.
+- Ranking functions help identify the best-performing products and customers.
 
-- Database Architecture
-- SQL Queries
-- Query Outputs
-- Sales Analysis
-- Profit Analysis
-- Running Revenue
-- Monthly Growth
-- Customer Rankings
+---
+
+# Skills Demonstrated
+
+- SQL
+- PostgreSQL
+- Data Exploration
+- Data Analysis
+- Aggregate Functions
+- Window Functions
+- Ranking Functions
+- Time-Series Analysis
+- Business Intelligence
+- Analytical Thinking
 
 ---
 
 # Learning Outcomes
 
-Through this project, I gained hands-on experience in:
+Through this project, I gained practical experience in:
 
-- Writing production-style SQL queries
-- Business data analysis
-- SQL optimization practices
+- Database Creation
+- Data Exploration
+- Business Analysis
 - Window Functions
-- Ranking Functions
+- ROW_NUMBER()
+- RANK()
+- LAG()
 - Running Totals
-- Time-series analysis
-- Organizing SQL projects for GitHub
+- Query Optimization
+- Writing Business-Oriented SQL Queries
 
 ---
 
 # Future Improvements
 
-Possible enhancements include:
-
-- SQL Views
-- Stored Procedures
-- Index Optimization
-- Query Performance Analysis
-- Dashboard using Power BI
-- Tableau Integration
+- Create SQL Views
+- Add Stored Procedures
+- Query Optimization using Indexes
+- Power BI Dashboard
+- Tableau Dashboard
 - Python (Pandas) Analysis
 - KPI Dashboard
 
 ---
 
-# Author
+#Author
 
 **Giridhar Krishna**
 
@@ -341,11 +317,4 @@ Data Analyst
 
 ---
 
-# Acknowledgements
-
-- Sample Superstore Dataset
-- PostgreSQL
-- VS Code
-- SQLTools Extension
-
----
+# If you found this project useful, consider giving it a star!
